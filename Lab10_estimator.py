@@ -1,4 +1,5 @@
 student_name = input("Enter your name: ")
+student_email = input("Enter you email")
 file_count = int(input("Enter number of files: "))
 average_size_mb = float(input("Enter average file size in MB: "))
 upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
@@ -10,6 +11,7 @@ transfer_seconds = total_megabits / upload_speed_mbps
 transfer_minutes = transfer_seconds / 60
  
 print("Student:", student_name)
+print("Email:",student_email)
 print("Total storage (MB):", total_mb)
 print("Approx. total storage (GB):", total_gb)
 print("Ideal transfer time (seconds):", transfer_seconds)
