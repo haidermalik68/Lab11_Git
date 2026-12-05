@@ -1,5 +1,4 @@
-# LAB_11_Git
-# Storage Estimator 
+# Storage Estimator - MB & GB Calculator
 
 A Python command-line utility from CS-117 Lab 10 to estimate storage requirements for user data.
 
